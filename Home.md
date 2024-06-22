@@ -9,3 +9,6 @@ Welcome to the MacroPad wiki!
 
 ## Support multiple keypresses
 * https://github.com/Chris--A/Keypad/blob/master/examples/MultiKey/MultiKey.ino
+
+## USB (Keyboard, mouse etc.) library
+* https://github.com/NicoHood/HID
